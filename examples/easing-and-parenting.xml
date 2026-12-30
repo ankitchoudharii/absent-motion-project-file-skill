@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<scene title="Easing and Parenting" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff0f172a" totalTime="3000" fps="60" depthOrder="true" amver="1002592" ffver="106" am="app.absentmotion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <nullobj id="2001" label="Orbit Center" startTime="0" endTime="3000">
+    <transform>
+      <location value="540.000000,960.000000,0.000000" />
+      <rotation loop="repeat">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="-360.000000" />
+      </rotation>
+    </transform>
+  </nullobj>
+  <shape id="2002" label="Satellite" startTime="0" endTime="3000" fillType="color" mediaFillMode="fill" s=".circle" parent="2001">
+    <transform>
+      <location value="240.000000,0.000000,0.000000" />
+      <scale>
+        <kf t="0.000000" v="1.000000,1.000000" />
+        <kf t="0.500000" v="1.500000,1.500000" e="elastic 0.25 1 0.5 1" />
+        <kf t="1.000000" v="1.000000,1.000000" e="bounce 0.3 0.8" />
+      </scale>
+    </transform>
+    <fillColor value="#ff38bdf8" />
+    <property name="size" type="vec2" value="60.000000,60.000000" />
+  </shape>
+  <embedScene id="2003" label="Looping Group" startTime="0" endTime="3000">
+    <transform>
+      <location value="540.000000,1500.000000,0.000000" />
+    </transform>
+    <scene title="" width="1080" height="1920" exportWidth="1080" exportHeight="1920" bgcolor="#00000000" totalTime="1000" fps="60" retime="loop">
+      <shape id="3001" label="Pulse" startTime="0" endTime="1000" fillType="color" mediaFillMode="fill" s=".star">
+        <transform>
+          <location value="540.000000,960.000000,0.000000" />
+          <rotation>
+            <kf t="0.000000" v="0.000000" />
+            <kf t="1.000000" v="-90.000000" e="cubicBezier 0.42 0 0.58 1" />
+          </rotation>
+        </transform>
+        <fillColor value="#fffacc15" />
+      </shape>
+    </scene>
+  </embedScene>
+</scene>

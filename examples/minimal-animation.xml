@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<scene title="Minimal Animation" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff101018" totalTime="2000" fps="60" depthOrder="true" amver="1002592" ffver="106" am="app.absentmotion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <shape id="1001" label="Animated Card" startTime="0" endTime="2000" fillType="color" mediaFillMode="fill" s=".roundrect">
+    <transform>
+      <location>
+        <kf t="0.000000" v="540.000000,1200.000000,0.000000" />
+        <kf t="0.500000" v="540.000000,960.000000,0.000000" e="cubicBezier 0 0 0.2 1" />
+        <kf t="1.000000" v="540.000000,960.000000,0.000000" />
+      </location>
+      <scale>
+        <kf t="0.000000" v="0.000000,0.000000" />
+        <kf t="0.400000" v="1.000000,1.000000" e="cubicBezier 0.25 -0.4 0.5 1.35" />
+      </scale>
+      <opacity>
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.250000" v="1.000000" e="cubicBezier 0.42 0 0.58 1" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff3b82f6" />
+    <property name="size" type="vec2" value="320.000000,180.000000" />
+    <property name="cornerRadius" type="float" value="32.000000" />
+  </shape>
+  <text id="1002" label="Title" startTime="0" endTime="2000" fillType="color" mediaFillMode="fill" size="28.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="900" align="center" parent="1001">
+    <transform>
+      <location value="0.000000,0.000000,0.000000" />
+    </transform>
+    <fillColor value="#ffffffff" />
+    <content>Absent Motion</content>
+  </text>
+</scene>
